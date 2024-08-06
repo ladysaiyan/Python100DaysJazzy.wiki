@@ -53,3 +53,5 @@ for number in range(1,101):
     else:
         print(number)
 ```
+
+The next challenge was a password generator
