@@ -31,3 +31,5 @@ print(max)
 
 ```
 These functions were really interesting as they operated like an Excel function to me which felt good! Also the fact that I could use what I learned from Day 1 to Day 5 is nice as well.
+
+She gave a very interesting illustration of [German mathematician Carl F Gauss](https://en.wikipedia.org/wiki/Carl_Friedrich_Gauss) and how he was a child prodigy with math. We were to replicate his elementary level math lol. [Learn more here](https://brilliant.org/wiki/gauss-the-prince-of-mathematics/)
