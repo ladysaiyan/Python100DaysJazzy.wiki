@@ -1,5 +1,6 @@
 These were my initial notes within Notepad++
 
+** Day 1 **
 ```python
 #Day 1
 #Variables - they store information
@@ -9,8 +10,9 @@ len(name)
 #print() will print to the terminal/console/user what is within the ()
 print(f"How many characters are in '{name}'? " +str(len(name)))
 #result = How many characters are in 'Jasmine'? 7
-
-
+```
+**Day 4 ( Didn't really take too many notes on the other days)**
+```python
 
 #🌟Day4 Random and Lists
 
@@ -36,7 +38,10 @@ print(random.randrange(1, 10, 2))  # Could print any odd integer from 1 to 9, in
 us_states = ["Pennsylvania","Florida","New Jersey","New York"]
 us_states[0] = "PA"
 us_states.append(input("Please add a state."))
+```
+** This was fun as I got to make a game based on the users input **
 
+```python
 #Rock Paper Scisor Game
 import random
 # Rock Paper Scissors ASCII Art
