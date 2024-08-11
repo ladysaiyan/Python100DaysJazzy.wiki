@@ -8,6 +8,7 @@ So functions are something I've already been using but now U can create my own!!
 1. Defines the function
 2. The "def" initiates that I am defining a function, next is the name, then "()", followed by ":"
 3. Inside you tell it what to do then you must call it
+4. Afterwards you call the functions
 
 ```python
 def jazzy_function_name(): 
