@@ -62,3 +62,5 @@ def jump():
 for step in range(6):
     jump()
 ```
+### Tabs vs Spaces for indentation
+So being new to this space I have no idea this was a big deal. Personally, I like Tab because it's easier and more efficient, but 4 spaces for indentation. I want to do it the official way that Python 3 recognizes which is spaces. Hence within Visual studio I set my Tab to be 4 spaces. So yaay I get the best of both worlds!
