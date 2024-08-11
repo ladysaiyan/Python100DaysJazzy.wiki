@@ -42,3 +42,23 @@ Next I had to try and get Reeborg through some hurdles
 
 https://github.com/user-attachments/assets/e45bd139-f19e-43b1-9caf-30ab906aa9ff
 
+To clean up my code a but I could use a range instead of a while loop
+```python
+def turn_right():
+    turn_left()
+    turn_left()
+    turn_left()
+
+def jump():
+    move()
+    turn_left()
+    move()
+    turn_right()
+    move()
+    turn_right()
+    move()
+    turn_left()    
+    
+for step in range(6):
+    jump()
+```
