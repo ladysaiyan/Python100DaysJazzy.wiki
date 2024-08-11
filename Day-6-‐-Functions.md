@@ -16,6 +16,7 @@ def jazzy_function_name():
 
 jazzy_function_name()
 ```
+### 8/11/24
 Next we played a little game to get [Reeeborg the robot](https://reeborg.ca/reeborg.html?lang=en&mode=python&menu=worlds%2Fmenus%2Freeborg_intro_en.json&name=Alone&url=worlds%2Ftutorial_en%2Falone.json) to move using Python
 ```python
 def turn_right():
@@ -36,3 +37,8 @@ move()
 It looked like this
 
 <img width="347" alt="image" src="https://github.com/user-attachments/assets/898d672e-0bed-4f5c-9316-0a9075a3e668">
+
+Next I had to try and get Reeborg through some hurdles
+
+https://github.com/user-attachments/assets/e45bd139-f19e-43b1-9caf-30ab906aa9ff
+
