@@ -70,7 +70,29 @@ Use "For" loop when you may want to run through a list and do something
 Use a "While" loop when you want to run something until a condition is met
 
 ## Next I needed it to go through random hurdles
+```python
+def turn_right():
+    turn_left()
+    turn_left()
+    turn_left()
+    
+def jump():
+    turn_left()
+    while not right_is_clear():
+        move()
+    turn_right()
+    move()
+    turn_right()
+    while front_is_clear():
+       move()
+    turn_left()
 
+while not at_goal():
+    if front_is_clear():
+        move()
+    elif wall_in_front():
+        jump()
+```
 
 https://github.com/user-attachments/assets/2a611f27-d298-402d-8e9f-4cd4096ec7d9
 
