@@ -64,3 +64,7 @@ for step in range(6):
 ```
 ### Tabs vs Spaces for indentation
 So being new to this space I have no idea this was a big deal. Personally, I like Tab because it's easier and more efficient, but 4 spaces for indentation. I want to do it the official way that Python 3 recognizes which is spaces. Hence within Visual studio I set my Tab to be 4 spaces. So yaay I get the best of both worlds!
+
+## For Loops vs While Loops
+Use "For" loop when you may want to run through a list and do something
+Use a "While" loop when you want to run something until a condition is met
