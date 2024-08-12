@@ -68,3 +68,9 @@ So being new to this space I have no idea this was a big deal. Personally, I lik
 ## For Loops vs While Loops
 Use "For" loop when you may want to run through a list and do something
 Use a "While" loop when you want to run something until a condition is met
+
+## Next I needed it to go through random hurdles
+
+
+https://github.com/user-attachments/assets/2a611f27-d298-402d-8e9f-4cd4096ec7d9
+
